@@ -10,7 +10,7 @@
 import { SunMoon, Moon, Sun } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useTheme } from "next-themes";
-import { useState, useEffect, JSX } from "react";
+import { JSX, useSyncExternalStore } from "react";
 
 import { Button } from "@/components/ui/button";
 import {
@@ -39,14 +39,17 @@ const themeOptions = [
     { value: "system", labelKey: "system" },
 ];
 
+const subscribe = () => () => {};
+
 export function ThemeSelector() {
     const t = useTranslations("ThemeSelector");
-    const [isClient, setIsClient] = useState(false);
+    // False on the server and during hydration, true afterwards
+    const isClient = useSyncExternalStore(
+        subscribe,
+        () => true,
+        () => false,
+    );
     const { setTheme, theme } = useTheme();
-
-    useEffect(() => {
-        setIsClient(true);
-    }, []);
 
     return (
         <DropdownMenu modal={false}>

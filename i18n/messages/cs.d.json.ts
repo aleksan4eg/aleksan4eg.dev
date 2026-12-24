@@ -7,6 +7,7 @@ declare const messages: {
         "name": "Aleksandr Gumroian",
         "about": "Kreativní a nadšený frontendový vývojář se sídlem v Česku 🇨🇿",
         "navigation": {
+            "openMenu": "Otevřít nabídku",
             "title": "Navigace",
             "home": "Domů",
             "about": "O mně",
@@ -38,7 +39,7 @@ declare const messages: {
     },
     "AboutPage": {
         "title": "O mně",
-        "metaTitle": "O mně — Aleksandr Gumroian | aleksa4eg.dev",
+        "metaTitle": "O mně — Aleksandr Gumroian | aleksan4eg.dev",
         "metaDescription": "A. Gumroian je kreativní a nadšený frontendový vývojář se sídlem v Česku 🇨🇿. Má zájem o vytváření uživatelsky přívětivých, přístupných a výkonných webových aplikací.",
         "metaKeywords": "Aleksandr Gumroian, Frontend Software Engineer, Česko, webové aplikace, uživatelsky přívětivé, přístupné, výkonné",
         "first": "Ahoj! Jmenuji se Aleksandr Gumroian a jsem softwarový inženýr se zájmem o tvorbu uživatelsky přívětivých, přístupných a výkonných webových aplikací.",
@@ -124,6 +125,7 @@ declare const messages: {
                 "reading": "Čtu",
                 "notStarted": "Nezačal jsem",
                 "others": "a další",
+                "unknown": "Neznámý autor",
                 "by": "od"
             }
         }
@@ -165,7 +167,7 @@ declare const messages: {
         "system": "Systémový"
     },
     "RootLayout": {
-        "metaTitle": "Aleksandr Gumroian — Frontend Software Engineer | aleksa4eg.dev",
+        "metaTitle": "Aleksandr Gumroian — Frontend Software Engineer | aleksan4eg.dev",
         "metaDescription": "A. Gumroian je kreativní a nadšený frontendový vývojář se sídlem v Česku 🇨🇿. Má zájem o vytváření uživatelsky přívětivých, přístupných a výkonných webových aplikací.",
         "metaKeywords": "A. Gumroian, Frontend Software Engineer, Česko, webové aplikace, uživatelsky přívětivé, přístupné, výkonné"
     }

@@ -16,9 +16,9 @@ const Stars = ({ knowledge }: StarsProps) => {
         <div className="flex items-center gap-1">
             <div className="relative">
                 <div className="flex gap-1">
-                    {Array.from({ length: 5 }, () => (
+                    {Array.from({ length: 5 }, (_, index) => (
                         <Star
-                            key={Math.random()}
+                            key={index}
                             strokeWidth={1.5}
                             className="size-4 text-yellow-500"
                         />
@@ -39,7 +39,6 @@ const Stars = ({ knowledge }: StarsProps) => {
                             knowledge % 1 !== 0 &&
                             index === Math.floor(knowledge)
                         ) {
-                            console.log(knowledge);
                             return (
                                 <StarHalf
                                     key={index}

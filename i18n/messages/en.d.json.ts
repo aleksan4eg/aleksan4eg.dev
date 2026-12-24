@@ -7,6 +7,7 @@ declare const messages: {
         "name": "Aleksandr Gumroian",
         "about": "Creative and enthusiastic Frontend Software Engineer based in Czechia 🇨🇿",
         "navigation": {
+            "openMenu": "Open menu",
             "title": "Navigation",
             "home": "Home",
             "about": "About",
@@ -38,7 +39,7 @@ declare const messages: {
     },
     "AboutPage": {
         "title": "About me",
-        "metaTitle": "About — Aleksandr Gumroian | aleksa4eg.dev",
+        "metaTitle": "About — Aleksandr Gumroian | aleksan4eg.dev",
         "metaDescription": "Aleksandr Gumroian is a creative and enthusiastic Frontend Software Engineer based in Czechia 🇨🇿. He is passionate about building user-friendly, accessible, and performant web applications.",
         "metaKeywords": "Aleksandr Gumroian, Frontend Software Engineer, Czechia, web applications, user-friendly, accessible, performant",
         "first": "Hi, I’m Aleksandr Gumroian — a software engineer with a passion for building user-friendly, accessible, and performant web applications.",
@@ -124,6 +125,7 @@ declare const messages: {
                 "reading": "Reading",
                 "notStarted": "Not started",
                 "others": "and others",
+                "unknown": "Unknown author",
                 "by": "by"
             }
         }
@@ -165,7 +167,7 @@ declare const messages: {
         "system": "System"
     },
     "RootLayout": {
-        "metaTitle": "Aleksandr Gumroian — Frontend Software Engineer | aleksa4eg.dev",
+        "metaTitle": "Aleksandr Gumroian — Frontend Software Engineer | aleksan4eg.dev",
         "metaDescription": "A. Gumroian is a creative and enthusiastic Frontend Software Engineer based in Czechia 🇨🇿. He is passionate about building user-friendly, accessible, and performant web applications.",
         "metaKeywords": "A. Gumroian, Frontend Software Engineer, Czechia, web applications, user-friendly, accessible, performant"
     }
