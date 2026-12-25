@@ -33,7 +33,12 @@ const MobileNavigation = ({ links }: { links: NavLinkType[] }) => {
     return (
         <Drawer open={isOpen} onOpenChange={setIsOpen}>
             <DrawerTrigger asChild>
-                <Button variant="ghost" size="icon" className="sm:hidden">
+                <Button
+                    variant="ghost"
+                    size="icon"
+                    className="sm:hidden"
+                    aria-label={t("navigation.openMenu")}
+                >
                     {isOpen ? <X /> : <Menu />}
                 </Button>
             </DrawerTrigger>

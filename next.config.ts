@@ -13,7 +13,9 @@ const nextConfig: NextConfig = {
     images: {
         remotePatterns: [
             {
-                hostname: "**",
+                // Book covers from Literal
+                protocol: "https",
+                hostname: "**.literal.club",
             },
         ],
     },
