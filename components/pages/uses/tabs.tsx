@@ -9,6 +9,7 @@
 
 import { ReactNode, useSyncExternalStore } from "react";
 
+import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
 const ALL = "all";
@@ -57,9 +58,12 @@ const UsesTabs = ({ label, allLabel, sections }: UsesTabsProps) => {
             >
                 {[{ id: ALL, title: allLabel }, ...sections].map(
                     ({ id, title }) => (
-                        <a
+                        // A plain <a> would add a history entry that Next.js
+                        // ignores when the user navigates back to it.
+                        <Link
                             key={id}
-                            href={`#${id}`}
+                            href={{ pathname: "/uses", hash: id }}
+                            scroll={false}
                             aria-current={current === id ? "true" : undefined}
                             className={cn(
                                 "hover:text-foreground focus-visible:ring-ring rounded-t-md border-b-2 border-transparent px-3 py-2 text-sm font-semibold whitespace-nowrap transition-colors duration-200 outline-none focus-visible:ring-2 focus-visible:ring-inset",
@@ -69,7 +73,7 @@ const UsesTabs = ({ label, allLabel, sections }: UsesTabsProps) => {
                             )}
                         >
                             {title}
-                        </a>
+                        </Link>
                     ),
                 )}
             </nav>
