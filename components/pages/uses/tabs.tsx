@@ -31,12 +31,15 @@ const subscribe = (callback: () => void) => {
     // Next.js links change the URL without firing "hashchange", the Navigation
     // API covers those. It is missing in older browsers and TypeScript's types.
     const { navigation } = window as Window & { navigation?: EventTarget };
+    // "currententrychange" fires synchronously inside history.pushState(), which
+    // Next.js calls from useInsertionEffect, where React forbids state updates.
+    const deferredCallback = () => queueMicrotask(callback);
 
     window.addEventListener("hashchange", callback);
-    navigation?.addEventListener("currententrychange", callback);
+    navigation?.addEventListener("currententrychange", deferredCallback);
     return () => {
         window.removeEventListener("hashchange", callback);
-        navigation?.removeEventListener("currententrychange", callback);
+        navigation?.removeEventListener("currententrychange", deferredCallback);
     };
 };
 const getHash = () => window.location.hash.slice(1);
