@@ -28,7 +28,7 @@ const NAVIGATION_LINKS: NavigationLink[] = [
     { key: "about", href: "/about", disabled: false },
     { key: "blog", href: "/blog", disabled: true },
     { key: "projects", href: "/projects", disabled: true },
-    { key: "uses", href: "/uses", disabled: true },
+    { key: "uses", href: "/uses", disabled: false },
 ];
 
 const OTHER_LINKS: OtherLink[] = [

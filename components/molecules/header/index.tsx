@@ -48,7 +48,7 @@ const Header = () => {
         {
             href: "/uses",
             label: t("navigation.uses"),
-            disabled: true,
+            disabled: false,
         },
         {
             href: "/contact",

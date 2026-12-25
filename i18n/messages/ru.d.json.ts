@@ -137,7 +137,23 @@ declare const messages: {
         "title": "Проекты"
     },
     "UsesPage": {
-        "title": "Инструменты"
+        "title": "Что я использую",
+        "metaTitle": "Инструменты — Александр Гумроян | aleksan4eg.dev",
+        "metaDescription": "Устройства, программы и инструменты, которыми Александр Гумроян пользуется каждый день.",
+        "metaKeywords": "Александр Гумроян, инструменты, устройства, программы, рабочее место, VS Code",
+        "intro": "Инструменты, которыми я пользуюсь каждый день.",
+        "notice": "⚡ Интересно, чем пользуются другие? На <link>uses.tech</link> собран большой список страниц /uses.",
+        "Tabs": {
+            "label": "Категории",
+            "all": "Все",
+            "hardware": "Устройства",
+            "software": "Программы",
+            "browser": "Расширения браузера",
+            "coding": "Разработка"
+        },
+        "Coding": {
+            "description": "Мой основной редактор — <editor>Visual Studio Code</editor> с темой <theme>Ayu Mirage</theme> и шрифтом <font>Fira Code</font> с включёнными лигатурами."
+        }
     },
     "ContactPage": {
         "title": "Контакты"

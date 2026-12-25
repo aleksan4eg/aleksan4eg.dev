@@ -137,7 +137,23 @@ declare const messages: {
         "title": "Projects"
     },
     "UsesPage": {
-        "title": "Uses"
+        "title": "What I use",
+        "metaTitle": "Uses — Aleksandr Gumroian | aleksan4eg.dev",
+        "metaDescription": "The hardware, software and tools Aleksandr Gumroian uses every day.",
+        "metaKeywords": "Aleksandr Gumroian, uses, hardware, software, tools, setup, VS Code",
+        "intro": "The tools and setup I rely on every day.",
+        "notice": "⚡ Curious what other people use? <link>uses.tech</link> has a big list of /uses pages.",
+        "Tabs": {
+            "label": "Categories",
+            "all": "All",
+            "hardware": "Hardware",
+            "software": "Software",
+            "browser": "Browser extensions",
+            "coding": "Coding"
+        },
+        "Coding": {
+            "description": "My main editor is <editor>Visual Studio Code</editor> with the <theme>Ayu Mirage</theme> theme and the <font>Fira Code</font> font, ligatures enabled."
+        }
     },
     "ContactPage": {
         "title": "Contact"

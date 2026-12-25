@@ -134,7 +134,23 @@
         "title": "Projekty"
     },
     "UsesPage": {
-        "title": "Nástroje"
+        "title": "Co používám",
+        "metaTitle": "Nástroje — Aleksandr Gumroian | aleksan4eg.dev",
+        "metaDescription": "Hardware, software a nástroje, které Aleksandr Gumroian používá každý den.",
+        "metaKeywords": "Aleksandr Gumroian, nástroje, hardware, software, vybavení, VS Code",
+        "intro": "Nástroje a vybavení, které používám každý den.",
+        "notice": "⚡ Zajímá vás, co používají ostatní? Na <link>uses.tech</link> najdete velký seznam stránek /uses.",
+        "Tabs": {
+            "label": "Kategorie",
+            "all": "Vše",
+            "hardware": "Hardware",
+            "software": "Software",
+            "browser": "Rozšíření prohlížeče",
+            "coding": "Programování"
+        },
+        "Coding": {
+            "description": "Mým hlavním editorem je <editor>Visual Studio Code</editor> s motivem <theme>Ayu Mirage</theme> a písmem <font>Fira Code</font> se zapnutými ligaturami."
+        }
     },
     "ContactPage": {
         "title": "Kontakt"
